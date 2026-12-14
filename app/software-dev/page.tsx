@@ -79,7 +79,7 @@ const features: FeatureObject[] = [
 const projects: ProjectObject[] = [
 	{
 		title: "Metalmark",
-		description: "CLI tool στο npm για static analysis και counterfactual refactoring κώδικα TypeScript.",
+		description: "Developer tool στο npm για static analysis και counterfactual refactoring κώδικα TypeScript.",
 		code: "https://github.com/NickChach/metalmark",
 		website: "https://www.npmjs.com/package/metalmark",
 		imgSrc: imageMetalmark,
