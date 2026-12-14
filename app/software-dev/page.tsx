@@ -9,6 +9,7 @@ import Projects from "@/components/projects/Projects";
 import imageNPMVulnScanner from "../../public/images/npm_vulnerability_scanner.webp";
 import imagePassagePin from "../../public/images/passagepin.webp";
 import imageSiteglass from "../../public/images/siteglass.webp";
+import imageMetalmark from "../../public/images/metalmark_visualiser.webp";
 import type { Metadata } from "next";
 import type { FeatureObject, ImageObject, ProjectObject } from "@/types";
 
@@ -76,6 +77,14 @@ const features: FeatureObject[] = [
 ];
 
 const projects: ProjectObject[] = [
+	{
+		title: "Metalmark",
+		description: "CLI tool στο npm για static analysis και counterfactual refactoring κώδικα TypeScript.",
+		code: "https://github.com/NickChach/metalmark",
+		website: "https://www.npmjs.com/package/metalmark",
+		imgSrc: imageMetalmark,
+		imgAlt: "Εικόνα από το visualiser του Metalmark.",
+	},
 	{
 		title: "PassagePin",
 		description: "Desktop app για semantic search αρχείων PDF με χρήση embedding μοντέλου τεχνητής νοημοσύνης.",
