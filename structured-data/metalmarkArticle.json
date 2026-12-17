@@ -1,0 +1,21 @@
+{
+	"@context": "https://schema.org",
+	"@type": "BlogPosting",
+	"mainEntityOfPage": {
+		"@type": "WebPage",
+		"@id": "https://www.nickchachlioutis.gr/blog/giati-valoume-llm-kanei-douleia-compiler"
+	},
+	"headline": "Γιατί να βάλουμε ένα LLM να κάνει τη δουλειά ενός compiler;",
+	"description": "Επανεξετάζοντας τον ρόλο των προγραμματιστών στην εποχή της AI, κι η ανάπτυξη του Metalmark.",
+	"inLanguage": "el-GR",
+	"publisher": {
+		"@type": "ProfessionalService",
+		"name": "Nova Constant Digital",
+		"url": "https://www.nickchachlioutis.gr/"
+	},
+	"author": {
+		"@type": "Person",
+		"name": "Νίκος Χαχλιούτης",
+		"url": "https://www.nickchachlioutis.gr/about"
+	}
+}
