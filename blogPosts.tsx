@@ -1375,7 +1375,7 @@ const blogPosts: BlogPostObject[] = [
 		tag: "Metalmark",
 		title: (
 			<>
-				Γιατί να βάλουμε ένα LLM να κάνει τη δουλειά ενός <em>compiler</em>;
+				Γιατί να βάλουμε ένα LLM να κάνει τη δουλειά ενός <em>compiler;</em>
 			</>
 		),
 		plainTitle: "Γιατί να βάλουμε ένα LLM να κάνει τη δουλειά ενός compiler;",
