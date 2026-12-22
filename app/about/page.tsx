@@ -49,7 +49,7 @@ export default function AboutPage() {
 							Nova Constant: Θέτοντας τα νέα <em className={styles.typewriter}>πρότυπα</em>
 						</>
 					}
-					subtitle="Ονομάζομαι Νίκος Χαχλιούτης κι είμαι full-stack web developer. Το πάθος μου είναι η δημιουργία σύγχρονων κι αξιόπιστων ψηφιακών προϊόντων κι υπηρεσιών."
+					subtitle="Ονομάζομαι Νίκος Χαχλιούτης κι είμαι full-stack software developer. Το πάθος μου είναι η δημιουργία σύγχρονων κι αξιόπιστων ψηφιακών προϊόντων κι υπηρεσιών."
 					image={image}
 				/>
 				<Description />

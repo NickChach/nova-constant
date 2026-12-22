@@ -1,11 +1,14 @@
+import type { BulletPointObject } from "@/types";
 import styles from "./bullet-point.module.css";
-import { LuArrowBigRight } from "react-icons/lu";
 
-export default function BulletPoint({ title, content }: { title: string; content: string }) {
+export type BulletPointProps = BulletPointObject & {
+	variant: "statement" | "spotlight" | "detail";
+};
+
+export default function BulletPoint({ title, content, variant }: BulletPointProps) {
 	return (
-		<section className={styles.bulletPoint}>
+		<section className={styles[variant]}>
 			<h2>{title}</h2>
-			<LuArrowBigRight className={styles.icon} />
 			<p>{content}</p>
 		</section>
 	);
