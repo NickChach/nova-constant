@@ -1,20 +1,73 @@
 .article {
-	padding: 1rem 1.5rem;
+	border-top: 0.25rem solid var(--red);
+	padding-top: 1.4vw;
+}
+
+.article h3 {
+	font-size: clamp(1.25rem, 2vw, 2.4rem);
+	letter-spacing: -0.02em;
+	text-wrap: pretty;
+}
+
+.article a,
+.featured a {
+	display: block;
+	color: inherit;
+	overflow-wrap: anywhere;
+}
+
+.article a:is(:hover, :focus-visible) span,
+.featured a:is(:hover, :focus-visible) span {
+	text-decoration: underline;
+	text-decoration-thickness: 0.075em;
+	text-underline-offset: 0.18em;
+}
+
+.featured {
+	grid-column: 1 / -1;
+	color: var(--white);
+	background-color: var(--dark-green);
+}
+
+.featured h3 {
+	font-size: clamp(2rem, 3.55vw, 5rem);
+	line-height: 1.08;
+	letter-spacing: -0.035em;
+	text-wrap: balance;
+}
+
+.featured a {
 	display: flex;
-	gap: clamp(1.75rem, calc(0.275rem + 2vw), 2.5rem);
-	justify-content: flex-start;
+	flex-direction: row-reverse;
 	align-items: center;
 }
 
-.icon {
-	width: 2.5rem;
+.featured img {
+	flex: none;
+	align-self: stretch;
+	width: 50%;
 	height: auto;
-	color: var(--dark-green);
+	object-fit: cover;
 }
 
-.article a {
-	font-size: clamp(1.25rem, calc(0.275rem + 2vw), 2.5rem);
-	font-weight: 700;
-	font-style: italic;
-	color: var(--dark-green);
+.featured span {
+	padding: 3vw;
+}
+
+@media (max-width: 48rem) {
+	.article {
+		padding-top: 1rem;
+	}
+
+	.featured a {
+		flex-direction: column;
+	}
+
+	.featured img {
+		width: 100%;
+	}
+
+	.featured span {
+		padding: 1.5rem;
+	}
 }

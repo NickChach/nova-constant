@@ -1,16 +1,20 @@
 import type { ArticleObject } from "@/types";
-import Article from "../article/article";
+import Article from "../article/Article";
 import styles from "./articles.module.css";
 
-export default function Articles({ articles }: { articles: ArticleObject[] }) {
+type ArticlesProps = {
+	articles: ArticleObject[];
+};
+
+export default function Articles({ articles }: ArticlesProps) {
 	return (
-		<article className={styles.articles}>
+		<section className={styles.articles}>
 			<h2>Άρθρα</h2>
 			<ul>
-				{articles.toReversed().map((article) => {
-					return <Article key={article.title} title={article.title} link={article.link} />;
-				})}
+				{articles.toReversed().map((article, index) => (
+					<Article key={article.link} article={article} featured={index === 0} />
+				))}
 			</ul>
-		</article>
+		</section>
 	);
 }

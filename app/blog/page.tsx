@@ -43,6 +43,7 @@ const articles: ArticleObject[] = blogPosts.map((blogPost) => {
 	return {
 		title: blogPost.plainTitle,
 		link: `/blog/${blogPost.slug}`,
+		image: blogPost.image,
 	};
 });
 

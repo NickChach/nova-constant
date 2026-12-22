@@ -77,7 +77,7 @@ const images: ImageObject[] = [
 	},
 	{
 		src: imageMetalmark,
-		alt: "Ένας LLM προσπαθεί να ξεμπλέξει τα dependencies ενός codebase.",
+		alt: "Ένα LLM προσπαθεί να ξεμπλέξει τα dependencies ενός codebase.",
 		width: 900,
 		height: 600,
 	},

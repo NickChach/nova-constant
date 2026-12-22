@@ -27,6 +27,7 @@ export type FeatureObject = {
 export type ArticleObject = {
 	title: string;
 	link: string;
+	image: ImageObject;
 };
 
 export type ContactObject = {
