@@ -3,7 +3,7 @@ import styles from "./web-dev.module.css";
 import Footer from "@/components/footer/Footer";
 import MainHero from "@/components/main-hero/MainHero";
 import Features from "@/components/features/Features";
-import imageWebDev from "../../public/images/business_growth.webp";
+import imageWebDev from "../../public/images/web-dev-cosmic.webp";
 import imageNeaAlexandras from "../../public/images/ta_nea_tis_alexandras.webp";
 import { LuRocket, LuMonitorSmartphone, LuTrendingUp, LuPalette, LuMail, LuHandshake } from "react-icons/lu";
 import Projects from "@/components/projects/Projects";
@@ -35,9 +35,9 @@ export const metadata: Metadata = {
 
 const image: ImageObject = {
 	src: imageWebDev,
-	alt: "Man with revenue chart going up.",
+	alt: "A website in space.",
 	width: 900,
-	height: 651,
+	height: 675,
 };
 
 const features: FeatureObject[] = [

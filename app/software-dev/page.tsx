@@ -3,7 +3,7 @@ import styles from "./software-dev.module.css";
 import Footer from "@/components/footer/Footer";
 import MainHero from "@/components/main-hero/MainHero";
 import Features from "@/components/features/Features";
-import imageSoftDev from "../../public/images/app_windows.webp";
+import imageSoftDev from "../../public/images/software-dev-cosmic.webp";
 import { LuCodeXml, LuBox, LuUsers, LuZap, LuSquareTerminal, LuGitBranch } from "react-icons/lu";
 import Projects from "@/components/projects/Projects";
 import imageNPMVulnScanner from "../../public/images/npm_vulnerability_scanner.webp";
@@ -38,9 +38,9 @@ export const metadata: Metadata = {
 
 const image: ImageObject = {
 	src: imageSoftDev,
-	alt: "Image of application windows.",
+	alt: "A software system in space.",
 	width: 900,
-	height: 699,
+	height: 675,
 };
 
 const features: FeatureObject[] = [
